@@ -1,6 +1,6 @@
 # Hi, I'm Kiamars Jahangiry 👋
 
-I build **WooCommerce plugins and PHP tools** that help shop owners track prices and catch catalog errors. I work with Persian and Arabic storefronts, where right-to-left layouts, Persian digits and the difference between rial and toman all matter.
+I build **WooCommerce plugins and PHP tools** that help shop owners track prices and catch catalog errors. I work with Persian storefronts, where right-to-left layouts, Persian digits and the difference between rial and toman all matter.
 
 ## Open-source projects
 
@@ -28,4 +28,4 @@ I build custom WordPress themes and WooCommerce plugins, adapt storefronts for r
 
 ## Get involved
 
-Have a question about Rival Price Watch? [Start a discussion](https://github.com/kiajahan/rival-price-watch/discussions) or [pick a good first issue](https://github.com/kiajahan/rival-price-watch/issues?q=is%3Aopen+label%3A%22good+first+issue%22). Thanks to the contributors who helped bring Persian, Arabic and Turkish translations to the plugin.
+Have a question about Rival Price Watch? [Start a discussion](https://github.com/kiajahan/rival-price-watch/discussions) or [pick a good first issue](https://github.com/kiajahan/rival-price-watch/issues?q=is%3Aopen+label%3A%22good+first+issue%22). Thanks to everyone who has contributed code, documentation, tests and the Arabic translation.
