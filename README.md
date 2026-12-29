@@ -28,4 +28,4 @@ I build custom WordPress themes and WooCommerce plugins, adapt storefronts for r
 
 ## Get involved
 
-Have a question about Rival Price Watch? [Start a discussion](https://github.com/kiajahan/rival-price-watch/discussions) or [pick a good first issue](https://github.com/kiajahan/rival-price-watch/issues?q=is%3Aopen+label%3A%22good+first+issue%22). Thanks to everyone who has contributed code, documentation, tests and the Arabic translation.
+Have a question about Rival Price Watch? [Start a discussion](https://github.com/kiajahan/rival-price-watch/discussions) or [pick a good first issue](https://github.com/search?q=user%3Akiajahan+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22&type=issues). Thanks to everyone who has contributed code, documentation, tests and the Arabic translation.
