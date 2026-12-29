@@ -1,6 +1,8 @@
 # Hi, I'm Kiamars Jahangiry 👋
 
-I build **WooCommerce plugins and PHP tools** that help shop owners track prices and catch catalog errors. I work with Persian storefronts, where right-to-left layouts, Persian digits and the difference between rial and toman all matter.
+I build **WooCommerce plugins and PHP tools** that help shop owners track prices and catch catalog errors. I also develop English and Persian storefronts. For Persian shops, I handle right-to-left layouts, Persian digits and conversions between rial and toman.
+
+**Need help with your store?** Email me at [jahangirykiamars@outlook.com](mailto:jahangirykiamars@outlook.com).
 
 ## Open-source projects
 
@@ -23,8 +25,6 @@ Extract price, currency and availability from product HTML with a dependency-fre
 ## Store development
 
 I build custom WordPress themes and WooCommerce plugins, adapt storefronts for right-to-left languages and automate product imports, price updates, backups and Excel reports.
-
-**Need help with your store?** Email me at [jahangirykiamars@outlook.com](mailto:jahangirykiamars@outlook.com).
 
 ## Get involved
 
