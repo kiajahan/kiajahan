@@ -14,6 +14,8 @@ Get an email when a competitor offers a lower price. Compare prices across 45 cu
 
 Find products with missing prices, broken buy links, invalid discounts or conflicting stock counts. The plugin checks your WooCommerce data locally and leaves your catalog unchanged.
 
+[![Catalog Checkup report showing urgent issues, warnings and direct links to edit affected products](https://github.com/kiajahan/catalog-checkup/raw/main/docs/screenshots/report.png)](https://github.com/kiajahan/catalog-checkup)
+
 ### [Product Price Reader](https://github.com/kiajahan/product-price-reader)
 
 Extract price, currency and availability from product HTML with a dependency-free PHP library. It understands Persian digits, rial and toman, and leaves fetching the page to your application.
