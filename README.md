@@ -24,6 +24,8 @@ Extract price, currency and availability from product HTML with a dependency-fre
 
 I build custom WordPress themes and WooCommerce plugins, adapt storefronts for right-to-left languages and automate product imports, price updates, backups and Excel reports.
 
+**Need help with your store?** Email me at [jahangirykiamars@outlook.com](mailto:jahangirykiamars@outlook.com).
+
 ## Get involved
 
 Have a question about Rival Price Watch? [Start a discussion](https://github.com/kiajahan/rival-price-watch/discussions) or [pick a good first issue](https://github.com/kiajahan/rival-price-watch/issues?q=is%3Aopen+label%3A%22good+first+issue%22). Thanks to the contributors who helped bring Persian, Arabic and Turkish translations to the plugin.
